@@ -13,3 +13,21 @@
   color: var(--danger);
   font-style: normal;
 }
+
+.FaucetPage__mindset-link {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.FaucetPage__mindset-link a {
+  color: #ff6b35;
+  font-size: 0.9rem;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.FaucetPage__mindset-link a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}

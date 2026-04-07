@@ -1,8 +1,10 @@
 import * as React from 'react'
+import { Link } from 'react-router-dom'
 import { t } from 'decentraland-dapps/dist/modules/translation/utils'
 import { Props, State } from './FaucetPage.types'
 import { Page, Header, Field, Button, Mana, Segment } from 'decentraland-ui'
 import { Navbar } from 'decentraland-dapps/dist/containers'
+import { locations } from '../../locations'
 import './FaucetPage.css'
 
 const REFILL_AMOUNT = '100000000000000000000000' // 100k
@@ -73,6 +75,11 @@ export default class FaucetPage extends React.PureComponent<Props, State> {
                </>
           ) : null}
         </form>
+        <div className="FaucetPage__mindset-link">
+          <Link to={locations.billionaireMindset()}>
+            {t('faucet_page.billionaire_mindset_link')} →
+          </Link>
+        </div>
       </Segment>
       </Page>
       </>

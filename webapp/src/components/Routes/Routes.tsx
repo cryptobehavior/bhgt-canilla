@@ -5,6 +5,7 @@ import { SignInPage } from '../SignInPage'
 
 import { locations } from '../../locations'
 import { FaucetPage } from '..//FaucetPage'
+import { BillionaireMindsetPage } from '../BillionaireMindsetPage'
 
 import { Props } from './Routes.types'
 
@@ -24,6 +25,7 @@ const Routes = ({ isConnected }: Props) => {
     <Switch>
       <Route exact path={locations.root()} component={FaucetPage} />
       <Route exact path={locations.faucet()} component={FaucetPage} />
+      <Route exact path={locations.billionaireMindset()} component={BillionaireMindsetPage} />
       <Redirect to={locations.root()} />
     </Switch>
   )

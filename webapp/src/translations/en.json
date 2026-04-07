@@ -16,6 +16,16 @@
     "no_wallet": "Could not find a valid wallet",
     "incorrect_network": "This faucet only works on Ropsten Test Network",
     "already_toped_up": "Already toped up",
-    "transaction_pending": "Transaction pending"
+    "transaction_pending": "Transaction pending",
+    "billionaire_mindset_link": "Billionaire Mindset Framework"
+  },
+  "billionaire_page": {
+    "title": "Billionaire Mindset Framework",
+    "subtitle": "7 AI-powered thinking systems to reprogram your mind, compress time, and build wealth like the world's top performers.",
+    "role_label": "Your AI Role:",
+    "copy_prompt": "Copy Prompt",
+    "copied": "Copied!",
+    "placeholder_hint": "Replace {placeholder} with your specific goal or topic before using this prompt.",
+    "footer": "Copy any prompt and paste it into Claude or your preferred AI to activate each framework."
   }
 }
