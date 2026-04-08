@@ -5,5 +5,6 @@ export interface Locations {
 export const locations: Locations = {
   root: () => '/',
   faucet: () => '/faucet',
-  signIn: () => '/sign-in'
+  signIn: () => '/sign-in',
+  contentStudio: () => '/content-studio'
 }
