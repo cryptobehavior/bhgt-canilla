@@ -1,0 +1,15 @@
+Period / Group,Category,Record Count,Top Findings
+2025-11,Monthly DTC Trend,2,"P0420(1), P0455(1)"
+2025-12,Monthly DTC Trend,2,"P0340(1), P0300(1)"
+2026-01,Monthly DTC Trend,2,"P0700(1), P0442(1)"
+2026-02,Monthly DTC Trend,2,"P0128(1), P0562(1)"
+2026-03,Monthly DTC Trend,3,"P0301(1), C121C(1), P0420;P0455(1)"
+2026-04,Monthly DTC Trend,1,P0562(1)
+Wrangler,Model System Trend,5,"Exhaust / Emissions(1), Engine(1), EVAP(1)"
+Grand Cherokee,Model System Trend,2,"EVAP(1), Electrical(1)"
+Cherokee,Model System Trend,4,"Engine(1), Transmission(1), Cooling(1)"
+Patriot,Model System Trend,1,Engine(1)
+100k-150k,Mileage DTC Trend,2,"P0455(1), P0420;P0455(1)"
+150k+,Mileage DTC Trend,1,P0562(1)
+30k-60k,Mileage DTC Trend,4,"P0300(1), P0128(1), C121C(1), P0562(1)"
+60k-100k,Mileage DTC Trend,5,"P0420(1), P0340(1), P0700(1), P0442(1), P0301(1)"

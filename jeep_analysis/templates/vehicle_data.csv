@@ -1,0 +1,2 @@
+record_id,date,vin,year,model,trim,mileage,dtc_codes,mitchell_id,symptoms,system_affected,diagnosis,repair_action,parts_replaced,labor_hours,repair_cost,technician,notes
+,,,,,,,,,,,,,,,,

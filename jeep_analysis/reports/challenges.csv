@@ -1,0 +1,13 @@
+Record ID,Date,Year,Model,Mileage,DTC Summary,Severity,System,Diagnosis
+A1B2C3D4,2025-11-03,2015,Wrangler,87450,P0420 (Powertrain),MEDIUM,Exhaust / Emissions,Catalytic converter efficiency below threshold
+E5F6G7H8,2025-11-17,2007,Grand Cherokee,124800,P0455 (Powertrain),MEDIUM,EVAP,EVAP system large leak - cracked purge valve hose
+I9J0K1L2,2025-12-04,2015,Cherokee,63200,P0340 (Powertrain),MEDIUM,Engine,Camshaft position sensor fault - Bank 1
+M3N4O5P6,2025-12-10,2018,Wrangler,41000,P0300 (Powertrain),HIGH,Engine,Random misfire - fouled spark plugs and worn coils
+Q7R8S9T0,2026-01-08,2015,Cherokee,98700,P0700 (Powertrain),MEDIUM,Transmission,TCM fault - fluid degraded; solenoid wear
+U1V2W3X4,2026-01-22,2017,Wrangler,76300,P0442 (Powertrain),MEDIUM,EVAP,EVAP small leak - gas cap not sealing
+Y5Z6A7B8,2026-02-05,2017,Cherokee,52100,P0128 (Powertrain),MEDIUM,Cooling,Thermostat stuck open
+C9D0E1F2,2026-02-19,2008,Grand Cherokee,153200,P0562 (Powertrain),MEDIUM,Electrical,Alternator output low - brushes worn
+G3H4I5J6,2026-03-07,2016,Patriot,88900,P0301 (Powertrain),HIGH,Engine,Failed injector on cylinder 1
+K7L8M9N0,2026-03-18,2018,Wrangler,34500,C121C (Chassis),MEDIUM-HIGH,ABS / Brakes,Front right wheel speed sensor damaged - trail damage
+O1P2Q3R4,2026-03-25,2015,Cherokee,111400,P0420;P0455 (Powertrain),MEDIUM,Exhaust / Emissions,Cat efficiency + EVAP hose leak - deferred maintenance
+S5T6U7V8,2026-04-02,2017,Wrangler,59800,P0562 (Powertrain),MEDIUM,Electrical,Alternator failing - diode pack

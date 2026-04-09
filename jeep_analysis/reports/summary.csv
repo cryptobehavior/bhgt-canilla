@@ -1,0 +1,32 @@
+Metric,Value
+Total Records,12
+Avg Repair Cost,$443.33
+Avg Labor Hours,2.08
+Total Revenue,$5320.0
+
+Top Jeep Models,Count
+Wrangler,5
+Cherokee,4
+Grand Cherokee,2
+Patriot,1
+
+Top Systems Affected,Count
+Engine,3
+Exhaust / Emissions,2
+EVAP,2
+Electrical,2
+Transmission,1
+Cooling,1
+ABS / Brakes,1
+
+Top 10 DTCs,Count
+P0562,2
+P0420,1
+P0455,1
+P0340,1
+P0300,1
+P0700,1
+P0442,1
+P0128,1
+P0301,1
+C121C,1
